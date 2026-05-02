@@ -1,0 +1,8 @@
+{
+  "user_id": "u1",
+  "portfolio": {
+    "stocks": 60,
+    "bonds": 30,
+    "cash": 10
+  }
+}

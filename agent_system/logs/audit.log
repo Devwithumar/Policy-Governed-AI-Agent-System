@@ -1,0 +1,4 @@
+2026-05-01 20:45:33,188 | INFO | audit_id=f3c6148abf43486d922a9e2e87396651 request_id=6ecc1c87-c20c-4562-b6e3-bab3e6399a51 user_id=u1 role=advisor policy=modified
+2026-05-01 20:45:49,677 | INFO | audit_id=47038fb3fbc24e39916777ea18c3919d request_id=9fbfaa89-0153-40f0-a623-e867cc488d7d user_id=u1 role=viewer policy=denied
+2026-05-01 20:46:41,526 | INFO | audit_id=7dd5810e03464e5dbe865fb8fad0277f request_id=329658ea-1e19-4710-ab43-25f9473bc9dd user_id=u1 role=viewer policy=denied
+2026-05-01 20:46:41,571 | INFO | audit_id=1466bbda8aea4ccd9c46dda1ce0e5509 request_id=44301583-11b7-433c-b7fd-ebacf2b4b681 user_id=u1 role=advisor policy=modified
